@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    padding: 40px;
+    line-height: 1.6rem;
+    background-color: #111827;
+    color: #F5F1EC;
+}
+
+header, footer{
+    background-color: #611010;
+    padding: 30px;
+}
+
+header h2{
+    color: #e4aa73;
+}
+
+.container{
+    border: 3px solid #c97c5d;
+    padding: 30px;
+}
+
+#about{
+    border: 2px solid #f2b880;
+    margin: 30px;
+    padding: 20px;
+
+}
+
+a {
+  color: #FFD60A !important;
+}
+
+
+
+
+
