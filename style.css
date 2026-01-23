@@ -12,7 +12,6 @@ body{
     color: rgb(230, 230, 230);
     font-family: 'Comico', cursive;
 
-    background-color: rgb(14, 25, 26);
     background-image: url('assets/images/background\ image\ 2.jpg');
     background-repeat: no-repeat;
     background-size: cover;
@@ -56,18 +55,15 @@ h2{
 }
 
 #about{
-    border: 2px solid #f2b880;
+    border: 2px rgb(103, 0, 0);
     margin: 30px;
     padding: 20px;
 
 }
 
-/* a {
-  color: rgb(254, 206, 78) !important;
-} */
-
 .hero .spider{
-    color: #111827;}
+    color: #111827;
+}
 
 li{
     list-style: none;
@@ -95,7 +91,7 @@ a:hover, a:focus {
 
 a:active {
     text-decoration: none;
-    color: rgb(254, 206, 69);
+    color: rgb(202, 163, 56);
     padding: 20px;
 }
 
